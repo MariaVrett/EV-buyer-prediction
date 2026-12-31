@@ -7,7 +7,7 @@ Machine learning analysis of prospective EV buyers (`Will_Buy_EV`) evaluated by 
 - **Dataset:** 668,665 training rows, 286,571 test rows, 13 features, 0 missing values (~17.5% positive class).
 - **Notebook:** [`notebooks/01_partA_ev_classification.ipynb`](notebooks/01_partA_ev_classification.ipynb)
 - **Best Single Model (5-Fold CV):** XGBoost (ROC-AUC = `0.94188`)
-- **Final 3-Model Ensemble (5-Fold CV):** `<paste your Section 7 ensemble name & ROC-AUC>`
+- **Final 3-Model Ensemble (5-Fold CV):** Weighted Logit Blend (weights `<LGB, XGB, CAT>`) — ROC-AUC = `0.942015`, PR-AUC = `0.757078`, Best-F1 = `0.7176` (threshold `0.353`)
 - **Submission File:** [`outputs/submission_3model_ensemble.csv`](outputs/submission_3model_ensemble.csv)
 
 ## Key Figures
